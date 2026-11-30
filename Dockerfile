@@ -2,7 +2,7 @@
 # Build from the project root: docker build -t riskpilot .
 
 # ---- Stage 1: build the React app ----
-FROM node:22-slim AS frontend
+FROM node:26-slim AS frontend
 WORKDIR /frontend
 # Install packages first so Docker can reuse this step when only code changes
 COPY frontend/package.json frontend/package-lock.json ./
